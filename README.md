@@ -18,3 +18,7 @@ sudo dnf install libdnf5-plugin-actions gcc-c++ cmake extra-cmake-modules kwin-d
 Disable the effect with `./install.sh --disable` and enable it again with `./install.sh --enable`.
 
 After DNF5 updates the `kwin` package, a systemd service automatically rebuilds the effect. The current session may use the previous build until your next Plasma login. At boot, the service checks the KWin version and whether the plugin is present, then rebuilds if needed. View the log with `journalctl -u kwin-relative-pointer-rebuild.service`.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
